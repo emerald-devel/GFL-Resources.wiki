@@ -22,7 +22,7 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
 insert picture here
 </details>
  
-## 
+## Killing Guides
 * Deathstacks and You - A guide to killing deathstacks
 
 # Tools for Greater Malding
