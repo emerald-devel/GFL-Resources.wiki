@@ -30,6 +30,10 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
 ## Killing Guides
 * Deathstacks and You - A guide to killing deathstacks
 
+## In-depth Guides
+* [Hongyeom's guide (2-para)](https://docs.google.com/document/d/1ozAhY3XNQqoqbQg14QUouQTdI7eslVk9qEkoee09i9k/edit?usp=sharing)
+* [Anon's guide (4-para)](https://docs.google.com/document/d/1jOrcwQzbBhajGvOe7iXol2lvh9CyDGm1YvaaEvxs2e0/edit)
+
 # Tools for Greater Malding
 * [KCCO movement simulator](https://github.com/emerald-devel/gfl-pl-ranking-kcco-move-visualizer)
 * [KR Sim - simulate battles outside of GFL client](https://docs.google.com/document/d/1wvpAAcm5Tt9xLSqgGvDrpEUuR1PKHdZw_Dlvxo0Szl8/edit)
