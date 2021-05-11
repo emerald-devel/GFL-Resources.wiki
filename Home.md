@@ -13,7 +13,9 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
 # Guides
 ## Basement & ELiD Zone
 Basement refers to the small sub-zone to the bottom left of the main map, and should be a priority for any parachute echelons you have to cap.
-* Basement turn-by-turn guide (0-3 para)
+* <details> <summary>Basement turn-by-turn guide (0-3 para)</summary>
+insert picture here
+</details>
 
 ELiD Zone refers to the sub-zone to the left of your starting positions, with a M4 NPC heading to the radar at Z1.
 * ELiD turn-by-turn guide
