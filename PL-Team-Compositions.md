@@ -16,3 +16,5 @@
   </p>
   </details>
 </details>
+
+  <a href="https://docs.google.com/spreadsheets/d/1hLsyE6846_OBpf2Q6flQFOpWjTOoEMGrm72b3I8l3nw/edit?usp=sharing">neokai's Squads on Ranking Planner (4-para)</a>
