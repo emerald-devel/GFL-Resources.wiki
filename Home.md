@@ -18,7 +18,9 @@ insert picture here
 </details>
 
 ELiD Zone refers to the sub-zone to the left of your starting positions, with a M4 NPC heading to the radar at Z1.
-* ELiD turn-by-turn guide
+<details> <summary>ELiD turn-by-turn guide</summary>
+insert picture here
+</details>
  
 ## 
 * Deathstacks and You - A guide to killing deathstacks
