@@ -1,7 +1,7 @@
 Welcome to the main page for PL Ranking, where you can find the resources to mald efficiently.
 
 # General Resources
-* Annotated Map for PL Ranking (map 1)
+* [Annotated Map for PL Ranking (map 1)](https://gflinfo.github.io/assets/pl-maps/pl_ld_withSpawns.png)
 * What is PL Ranking? (Youtube link)
 * [KR most-used dolls/fairies](https://github.com/emerald-devel/GFL-Resources/wiki/KR-top100-doll-fairy-usage)
 
@@ -10,6 +10,13 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
 * [neokai's teams](https://docs.google.com/spreadsheets/d/1hLsyE6846_OBpf2Q6flQFOpWjTOoEMGrm72b3I8l3nw/edit?usp=sharing)
 
 # Guides
+## Basement & ELiD Zone
+Basement refers to the small sub-zone to the bottom left of the main map, and should be a priority for any parachute echelons you have to cap.
+* Basement turn-by-turn guide (0-3 para)
+ELiD Zone refers to the sub-zone to the left of your starting positions, with a M4 NPC heading to the radar at Z1.
+* ELiD turn-by-turn guide
+ 
+## 
 * Deathstacks and You - A guide to killing deathstacks
 
 # Tools for Greater Malding
