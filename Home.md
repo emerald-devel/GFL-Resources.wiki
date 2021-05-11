@@ -7,8 +7,7 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
 * [KR most-used dolls/fairies (Infographic)](https://github.com/emerald-devel/GFL-Resources/wiki/KR-top100-doll-fairy-usage)
 
 # Team Compositions
-[sample PL Team Compositions](https://github.com/emerald-devel/GFL-Resources/wiki/PL-Team-Compositions)
-* [neokai's teams](https://docs.google.com/spreadsheets/d/1hLsyE6846_OBpf2Q6flQFOpWjTOoEMGrm72b3I8l3nw/edit?usp=sharing)
+* [sample PL Team Compositions](https://github.com/emerald-devel/GFL-Resources/wiki/PL-Team-Compositions)
 
 # Guides
 ## Basement & ELiD Zone
