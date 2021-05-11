@@ -15,7 +15,7 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
 Basement refers to the small sub-zone to the bottom left of the main map, and should be a priority for any parachute echelons you have to cap.
 <details> <summary>Basement turn-by-turn guide (0-3 para)</summary>
 <p align="center">
-  <img width="300" src="https://github.com/emerald-devel/GFL-Resources/blob/148b8094de957a05a734bbedb3e0976a60a9914e/basement_movelist.png">
+  <img src="https://github.com/emerald-devel/GFL-Resources/blob/148b8094de957a05a734bbedb3e0976a60a9914e/basement_movelist.png">
 </p>
 </details>
 
