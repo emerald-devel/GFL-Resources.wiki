@@ -2,7 +2,8 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
 
 # General Resources
 * [Annotated Map for PL Ranking (map 1)](https://gflinfo.github.io/assets/pl-maps/pl_ld_withSpawns.png)
-* [![What is PL Ranking? Summary of what's what (Youtube link)](https://img.youtube.com/vi/mBHMPm3XpPQ/0.jpg)](https://www.youtube.com/watch?v=mBHMPm3XpPQ)
+* What is PL Ranking? Summary of what's what (Youtube link)
+[![What is PL Ranking? Summary of what's what (Youtube link)](https://img.youtube.com/vi/mBHMPm3XpPQ/0.jpg)](https://www.youtube.com/watch?v=mBHMPm3XpPQ)
 * [KR most-used dolls/fairies (Infographic)](https://github.com/emerald-devel/GFL-Resources/wiki/KR-top100-doll-fairy-usage)
 
 # Team Compositions
