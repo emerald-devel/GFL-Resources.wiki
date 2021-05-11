@@ -30,6 +30,7 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
 * Deathstacks and You - A guide to killing deathstacks
 
 ## In-depth Guides
+**Disclaimer: In-depth guides are provided by contributors as-is. Use the guides at your own risk.**
 * [Hongyeom's guide (2-para)](https://docs.google.com/document/d/1ozAhY3XNQqoqbQg14QUouQTdI7eslVk9qEkoee09i9k/edit?usp=sharing)
 * [Anon's guide (4-para)](https://docs.google.com/document/d/1jOrcwQzbBhajGvOe7iXol2lvh9CyDGm1YvaaEvxs2e0/edit)
 
