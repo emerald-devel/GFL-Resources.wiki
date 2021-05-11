@@ -22,3 +22,4 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
 
 # Tools for Greater Malding
 * [KCCO movement simulator](https://github.com/emerald-devel/gfl-pl-ranking-kcco-move-visualizer)
+* [KR Sim - simulate battles outside of GFL client](https://docs.google.com/document/d/1wvpAAcm5Tt9xLSqgGvDrpEUuR1PKHdZw_Dlvxo0Szl8/edit)
