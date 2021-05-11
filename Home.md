@@ -23,7 +23,7 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
 <details> <summary>ELiD turn-by-turn guide</summary>
   This infographic needs updating!
   <p align="center">
-    <img src="https://github.com/emerald-devel/GFL-Resources/blob/148b8094de957a05a734bbedb3e0976a60a9914e/ELiD_movelist.png">
+    <img src="ELiD_movelist.png">
   </p>
 </details>
  
