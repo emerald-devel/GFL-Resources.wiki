@@ -31,7 +31,8 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
 
 ## In-depth Guides
 **Disclaimer: In-depth guides are provided by contributors as-is. Use the guides at your own risk.**
-* [Hongyeom's guide (2-para)](https://docs.google.com/document/d/1ozAhY3XNQqoqbQg14QUouQTdI7eslVk9qEkoee09i9k/edit?usp=sharing)
+* [Hongyeom's guide (2-para), Part 1: Overview](https://docs.google.com/document/d/1BK8g0ilHzclki8CO_0DLECbFScdNzyEr7vYS4ved2-M/edit?usp=sharing)
+* [Hongyeom's guide (2-para), Part 2: movelist](https://docs.google.com/document/d/1ozAhY3XNQqoqbQg14QUouQTdI7eslVk9qEkoee09i9k/edit?usp=sharing)
 * [Anon's guide (4-para)](https://docs.google.com/document/d/1jOrcwQzbBhajGvOe7iXol2lvh9CyDGm1YvaaEvxs2e0/edit)
 
 # Tools for Greater Malding
