@@ -29,7 +29,7 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
 ## Killing Guides
 * Deathstacks and You - A guide to killing deathstacks
 Deathstacks fall into 8 varieties, ranging from annoying to almost unforgiving.
-* * Test
+ * Test
 
 ## In-depth Guides
 **Disclaimer: In-depth guides are provided by contributors as-is. Use the guides at your own risk.**
