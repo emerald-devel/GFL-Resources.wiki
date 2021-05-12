@@ -30,7 +30,8 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
 * Deathstacks fall into 8 varieties, ranging from annoying to almost unforgiving.
 <details> <summary>Breakdown of Deathstacks</summary>
   <p align="center">
-    <img src="https://github.com/emerald-devel/GFL-Resources/blob/c9c514056e8aa078080559fc08be7979a2e136a5/ELiD_movelist.png">
+    <img src="https://github.com/emerald-devel/GFL-Resources/blob/97c581c4fc8c44b354f37a2fdce0860decf84760/deathstack_kill_breakdown.png">
+    <img src="https://github.com/emerald-devel/GFL-Resources/blob/97c581c4fc8c44b354f37a2fdce0860decf84760/deathstack_kill_breakdown.png">
   </p>
 </details>
 
