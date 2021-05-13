@@ -35,6 +35,7 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
   </p>
 </details>
 [![What is PL Ranking? Summary of what's what (Youtube link)](https://img.youtube.com/vi/mBHMPm3XpPQ/0.jpg)](https://www.youtube.com/watch?v=mBHMPm3XpPQ)
+
 * There are 2 main squads to kill deathstacks: Kordboat and PPBB.
   * Kordboat can clear all stacks, but is more RNG-prone (MG targeting is random)
   * PPBB is more consistent, but needs more help (EMP, Suee, Construction) to kill certain deathstacks
