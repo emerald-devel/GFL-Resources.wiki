@@ -34,6 +34,15 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
     <img src="https://github.com/emerald-devel/GFL-Resources/blob/97c581c4fc8c44b354f37a2fdce0860decf84760/deathstack_kill_breakdown.png">
   </p>
 </details>
+* There are 2 main squads to kill deathstacks: Kordboat and PPBB.
+  * Kordboat can clear all stacks, but is more RNG-prone (MG targeting is random)
+  * PPBB is more consistent, but needs more help (EMP, Suee, Construction) to kill certain deathstacks
+<details> <summary>Kordboat kills</summary>
+  <p align="center">
+    <img src=" ">
+    <img src=" ">
+  </p>
+</details>
 
 ## In-depth Guides
 **Disclaimer: In-depth guides are provided by contributors as-is. Use the guides at your own risk.**
