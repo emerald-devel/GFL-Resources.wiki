@@ -20,6 +20,7 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
   * Help UMP45 NPC achieve their objective (console at P5)
   * Maintain supply line to HQ (supply node will move to a new location at certain turns)
   * Cap nodes (Isomer scoring mechanics)
+* **For a detailed breakdown of the ranking map please refer to one of the detailed guides below**.
 
 ## Key Changes from Old Servers
 * EN's edition of PL differs from older servers in 3 ways.
@@ -29,7 +30,7 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
    * Suee + Construction
    * Construction + Landmine
    * Construction + Golyat (bean)
-**Do NOT place Suee together on Landmine or a Golyat (bean). Suee will overwrite the landmine/bean, essentially wasting the other facility.**
+ * **Do NOT place Suee together on Landmine or a Golyat (bean). Suee will overwrite the landmine/bean, essentially wasting the other facility.**
 
 # Guides
 ## Basement & ELiD Zone
