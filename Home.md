@@ -46,6 +46,8 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
 * [KCCO movement simulator](https://github.com/emerald-devel/gfl-pl-ranking-kcco-move-visualizer)
 * [KR Sim - simulate battles outside of GFL client](https://docs.google.com/document/d/1wvpAAcm5Tt9xLSqgGvDrpEUuR1PKHdZw_Dlvxo0Szl8/edit)
 
+***
+
 # Quick Guides on Specific Sections
 ## Basement & ELiD Zone
 Basement refers to the small sub-zone to the bottom left of the main map, and should be a priority for any parachute echelons you have to cap.
@@ -80,7 +82,3 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
   <p>
     <a href="https://www.youtube.com/playlist?list=PLuXO87UFhkMmeEWNW4NzS-CYwzbwjNM-e"><img src="https://github.com/emerald-devel/GFL-Resources/blob/378c688a41222b2720b0ae5106dca8e6fa3e2c48/ppbb_Excellyon.png">
   </p>
-<details> <summary>Kordboat kills</summary>
-  <p>
-  </p>
-</details>
