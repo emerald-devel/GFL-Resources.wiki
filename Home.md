@@ -65,6 +65,13 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
 </details>
  
 ## Killing Guides: Deathstacks and You
+
+[![Killing Deathstacks (from Triscuiticus - Youtube link)](https://img.youtube.com/vi/W-AQKh2x5_s/0.jpg)](https://www.youtube.com/watch?v=W-AQKh2x5_s)
+<details> <summary>ppbb kills</summary>
+  <p>
+    <a href="https://www.youtube.com/playlist?list=PLuXO87UFhkMmeEWNW4NzS-CYwzbwjNM-e"><img src="https://github.com/emerald-devel/GFL-Resources/blob/378c688a41222b2720b0ae5106dca8e6fa3e2c48/ppbb_Excellyon.png">
+  </p>
+
 * Deathstacks fall into 8 varieties, ranging from annoying to almost unforgiving.
 <details> <summary>Breakdown of Deathstacks</summary>
   <p align="center">
@@ -73,12 +80,8 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
   </p>
 </details>
 
+
 * There are 2 main squads to kill deathstacks: Kordboat and PPBB.
   * Kordboat can clear all stacks, but is more RNG-prone (MG targeting is random)
   * PPBB is more consistent, but needs more help (EMP, Suee, Construction) to kill certain deathstacks
 
-[![Killing Deathstacks (from Triscuiticus - Youtube link)](https://img.youtube.com/vi/W-AQKh2x5_s/0.jpg)](https://www.youtube.com/watch?v=W-AQKh2x5_s)
-<details> <summary>ppbb kills</summary>
-  <p>
-    <a href="https://www.youtube.com/playlist?list=PLuXO87UFhkMmeEWNW4NzS-CYwzbwjNM-e"><img src="https://github.com/emerald-devel/GFL-Resources/blob/378c688a41222b2720b0ae5106dca8e6fa3e2c48/ppbb_Excellyon.png">
-  </p>
