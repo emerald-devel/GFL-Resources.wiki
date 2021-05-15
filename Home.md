@@ -50,6 +50,7 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
 * [Hongyeom's guide (2-para), Part 1: Overview](https://docs.google.com/document/d/1BK8g0ilHzclki8CO_0DLECbFScdNzyEr7vYS4ved2-M/edit?usp=sharing)
 * [Hongyeom's guide (2-para), Part 2: movelist](https://docs.google.com/document/d/1ozAhY3XNQqoqbQg14QUouQTdI7eslVk9qEkoee09i9k/edit?usp=sharing)
 * [Anon's guide (4-para)](https://docs.google.com/document/d/1jOrcwQzbBhajGvOe7iXol2lvh9CyDGm1YvaaEvxs2e0/edit)
+* [Assassin Eclipse's guide (1-para)](https://docs.google.com/document/d/1omKLGHuGR9o0Gp0zV00DkHbv0c3iyZwPP8oeB95TRTI/edit?usp=sharing)
 
 # Tools for Greater Malding
 * [KCCO movement simulator](https://github.com/emerald-devel/gfl-pl-ranking-kcco-move-visualizer)
