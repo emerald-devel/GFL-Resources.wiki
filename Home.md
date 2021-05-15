@@ -20,7 +20,6 @@ Basement refers to the small sub-zone to the bottom left of the main map, and sh
 
 ELiD Zone refers to the sub-zone to the left of your starting positions, with a M4 NPC heading to the radar at Z1.
 <details> <summary>ELiD turn-by-turn guide</summary>
-  This infographic needs updating!
   <p align="center">
     <img src="https://github.com/emerald-devel/GFL-Resources/blob/c9c514056e8aa078080559fc08be7979a2e136a5/ELiD_movelist.png">
   </p>
