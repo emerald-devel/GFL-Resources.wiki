@@ -10,6 +10,26 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
 * [sample PL Team Compositions](https://github.com/emerald-devel/GFL-Resources/wiki/PL-Team-Compositions)
 
 ***
+# Polarized Light - Labyrinth Defense
+## Overview
+* Map type: Day
+* Turn Limit: 8 (ends before start of Turn 9, i.e. includes enemy turn 8)
+* Scoring:
+  * Kill enemies
+  * Help M4 NPC achieve their objective (radar node at Z1)
+  * Help UMP45 NPC achieve their objective (console at P5)
+  * Maintain supply line to HQ (supply node will move to a new location at certain turns)
+  * Cap nodes (Isomer scoring mechanics)
+
+## Key Changes from Old Servers
+* EN's edition of PL differs from older servers in 3 ways.
+1. Kill score is 10% of **current CE**, not original CE as in older servers. This means that stuff that damages enemies outside of combat, i.e. golyats(beans), Landmine fairy, Rocket fairy etc, will **also** reduce the score you gain.
+2. KCCO mobs have Expand logic, with Yegor's boss spawn having Alert logic.
+3. Certain strategic fairies can be stacked together on the same node to stack bonuses. Known "combinations":
+   * Suee + Construction
+   * Construction + Landmine
+   * Construction + Golyat (bean)
+**Do NOT place Suee together on Landmine or a Golyat (bean). Suee will overwrite the landmine/bean, essentially wasting the other facility.**
 
 # Guides
 ## Basement & ELiD Zone
@@ -35,14 +55,6 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
     <img src="https://github.com/emerald-devel/GFL-Resources/blob/97c581c4fc8c44b354f37a2fdce0860decf84760/deathstack_kill_breakdown.png">
   </p>
 </details>
-
-* EN's edition of PL differs from older servers in 2 ways.
-1. Kill score is 10% of **current CE**, not original CE as in older servers. This means that stuff that damages enemies outside of combat, i.e. golyats(beans), Landmine fairy, Rocket fairy etc, will **also** reduce the score you gain.
-2. Certain strategic fairies can be stacked together on the same node to stack bonuses. Known "combinations":
-  * Suee + Construction
-   * Construction + Landmine
-   * Construction + Golyat (bean)
-**Do NOT place Suee together on Landmine or a Golyat (bean). Suee will overwrite the landmine/bean, essentially wasting the other facility.**
 
 * There are 2 main squads to kill deathstacks: Kordboat and PPBB.
   * Kordboat can clear all stacks, but is more RNG-prone (MG targeting is random)
