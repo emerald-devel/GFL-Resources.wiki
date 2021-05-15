@@ -35,6 +35,7 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
     <img src="https://github.com/emerald-devel/GFL-Resources/blob/97c581c4fc8c44b354f37a2fdce0860decf84760/deathstack_kill_breakdown.png">
   </p>
 </details>
+
 * EN's edition of PL differs from older servers in 2 ways.
 1. Kill score is 10% of **current CE**, not original CE as in older servers. This means that stuff that damages enemies outside of combat, i.e. golyats(beans), Landmine fairy, Rocket fairy etc, will **also** reduce the score you gain.
 2. Certain strategic fairies can be stacked together on the same node to stack bonuses. Known "combinations":
