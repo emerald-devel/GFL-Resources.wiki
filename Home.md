@@ -9,6 +9,8 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
 # Team Compositions
 * [sample PL Team Compositions](https://github.com/emerald-devel/GFL-Resources/wiki/PL-Team-Compositions)
 
+***
+
 # Guides
 ## Basement & ELiD Zone
 Basement refers to the small sub-zone to the bottom left of the main map, and should be a priority for any parachute echelons you have to cap.
@@ -37,8 +39,8 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
 1. Kill score is 10% of **current CE**, not original CE as in older servers. This means that stuff that damages enemies outside of combat, i.e. golyats(beans), Landmine fairy, Rocket fairy etc, will **also** reduce the score you gain.
 2. Certain strategic fairies can be stacked together on the same node to stack bonuses. Known "combinations":
   * Suee + Construction
-  * Construction + Landmine
-  * Construction + Golyat (bean)
+   * Construction + Landmine
+   * Construction + Golyat (bean)
 **Do NOT place Suee together on Landmine or a Golyat (bean). Suee will overwrite the landmine/bean, essentially wasting the other facility.**
 
 * There are 2 main squads to kill deathstacks: Kordboat and PPBB.
