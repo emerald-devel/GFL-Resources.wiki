@@ -63,11 +63,11 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
 
 [![Killing Deathstacks (from Triscuiticus - Youtube link)](https://img.youtube.com/vi/W-AQKh2x5_s/0.jpg)](https://www.youtube.com/watch?v=W-AQKh2x5_s)
 <details> <summary>ppbb kills</summary>
-  <p align="center">
-    <a href="https://www.youtube.com/playlist?list=PLuXO87UFhkMmeEWNW4NzS-CYwzbwjNM-e"><img src=" ">
+  <p>
+    <a href="https://www.youtube.com/playlist?list=PLuXO87UFhkMmeEWNW4NzS-CYwzbwjNM-e"><img src="https://github.com/emerald-devel/GFL-Resources/blob/378c688a41222b2720b0ae5106dca8e6fa3e2c48/ppbb_Excellyon.png">
   </p>
 <details> <summary>Kordboat kills</summary>
-  <p align="center">
+  <p>
     <img src=" ">
     <img src=" ">
   </p>
