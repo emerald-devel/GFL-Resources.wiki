@@ -62,6 +62,10 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
   * PPBB is more consistent, but needs more help (EMP, Suee, Construction) to kill certain deathstacks
 
 [![Killing Deathstacks (from Triscuiticus - Youtube link)](https://img.youtube.com/vi/W-AQKh2x5_s/0.jpg)](https://www.youtube.com/watch?v=W-AQKh2x5_s)
+<details> <summary>ppbb kills</summary>
+  <p align="center">
+    <a href="https://www.youtube.com/playlist?list=PLuXO87UFhkMmeEWNW4NzS-CYwzbwjNM-e"><img src=" ">
+  </p>
 <details> <summary>Kordboat kills</summary>
   <p align="center">
     <img src=" ">
