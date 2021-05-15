@@ -73,6 +73,8 @@ ELiD Zone refers to the sub-zone to the left of your starting positions, with a 
   </p>
 </details>
 
+***
+
 ## In-depth Guides
 **Disclaimer: In-depth guides are provided by contributors as-is. Use the guides at your own risk.**
 * [Assassin Eclipse's guide (1-para)](https://docs.google.com/document/d/1omKLGHuGR9o0Gp0zV00DkHbv0c3iyZwPP8oeB95TRTI/edit?usp=sharing)
