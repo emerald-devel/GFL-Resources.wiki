@@ -84,3 +84,8 @@ A big chunk of score is locked behind killing the 15 deathstacks crowding the no
     <a href="https://www.youtube.com/playlist?list=PLuXO87UFhkMmeEWNW4NzS-CYwzbwjNM-e"><img src="https://github.com/emerald-devel/GFL-Resources/blob/378c688a41222b2720b0ae5106dca8e6fa3e2c48/ppbb_Excellyon.png">
   </p>
  </details>
+<details> <summary>Kordboat kills</summary>
+  <p>
+    <a href="https://www.bilibili.com/video/BV1vJ411E75J?p=1"><img src="https://github.com/emerald-devel/GFL-Resources/blob/378c688a41222b2720b0ae5106dca8e6fa3e2c48/ppbb_Excellyon.png">
+  </p>
+ </details>
