@@ -37,7 +37,7 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
 * [Assassin Eclipse's guide (1-para)](https://docs.google.com/document/d/1omKLGHuGR9o0Gp0zV00DkHbv0c3iyZwPP8oeB95TRTI/edit?usp=sharing)
 * [Hongyeom's notes (2-para), Part 1: Overview](https://docs.google.com/document/d/1BK8g0ilHzclki8CO_0DLECbFScdNzyEr7vYS4ved2-M/edit?usp=sharing)
 * [Hongyeom's notes (2-para), Part 2: movelist](https://docs.google.com/document/d/1ozAhY3XNQqoqbQg14QUouQTdI7eslVk9qEkoee09i9k/edit?usp=sharing)
-* [MrFail's notes (2-para)](https://docs.google.com/document/d/1VhM2pmsWPKb_tIsdITeXpDYMfxQbxJryBopyB_6a18s/edit)
+* [MrFail's notes (3-para)](https://docs.google.com/document/d/1VhM2pmsWPKb_tIsdITeXpDYMfxQbxJryBopyB_6a18s/edit)
 * [Etrikia's notes (3-para)](https://docs.google.com/document/d/1Yj9zahZDaw1n1UQXsvCtzC_o9eiAehjv20FM03ADXCI/edit?usp=sharing)
 * [Anon's guide (4-para)](https://docs.google.com/document/d/1jOrcwQzbBhajGvOe7iXol2lvh9CyDGm1YvaaEvxs2e0/edit)
 * [DMesse's Common mistakes list](https://pastebin.com/iJeGvFni)
