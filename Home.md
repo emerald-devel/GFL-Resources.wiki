@@ -79,6 +79,8 @@ A big chunk of score is locked behind killing the 15 deathstacks crowding the no
   * Kordboat can clear all stacks, but is more RNG-prone (MG targeting is random)
   * PPBB is more consistent, but needs more help (EMP, Suee, Construction) to kill certain deathstacks
 
+[neokai's PL deathstack playlist (Youtube)](https://www.youtube.com/watch?v=ZlIs4PTgIXs&list=PLs8vOjuqznhgZ-ZVYS9ixrG4NcZxeKj2c)- mix of ppbb and kordboat, comes with kiting notes.
+
 <details> <summary>ppbb kiting videos</summary>
   <p>
     <a href="https://www.youtube.com/playlist?list=PLuXO87UFhkMmeEWNW4NzS-CYwzbwjNM-e"><img src="https://github.com/emerald-devel/GFL-Resources/blob/378c688a41222b2720b0ae5106dca8e6fa3e2c48/ppbb_Excellyon.png">
