@@ -41,6 +41,7 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
 * [MrFail's notes (3-para)](https://docs.google.com/document/d/1VhM2pmsWPKb_tIsdITeXpDYMfxQbxJryBopyB_6a18s/edit)
 * [Etrikia's notes (3-para)](https://docs.google.com/document/d/1Yj9zahZDaw1n1UQXsvCtzC_o9eiAehjv20FM03ADXCI/edit?usp=sharing)
 * [Anon's guide (4-para)](https://docs.google.com/document/d/1jOrcwQzbBhajGvOe7iXol2lvh9CyDGm1YvaaEvxs2e0/edit)
+* [Yellowfin's 1.2mil guide](https://docs.google.com/spreadsheets/d/1vocpfustZZNe8BjZ1G_Awk5arGWSgHkoC_nSBc44Ny8/edit?usp=sharing)
 * [DMesse's Common mistakes list](https://pastebin.com/iJeGvFni)
 
 ## Tools for Greater Malding
