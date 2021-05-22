@@ -28,9 +28,10 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
 2. KCCO mobs have Expand logic, with Yegor's boss spawn having Alert logic.
 3. Certain strategic fairies can be stacked together on the same node to stack bonuses. Known "combinations":
    * Suee + Construction
+   * Suee + Golyat (bean)
    * Construction + Landmine
    * Construction + Golyat (bean)
- * **Do NOT place Suee together on Landmine or a Golyat (bean). Suee will overwrite the landmine/bean, essentially wasting the other facility.**
+ * **Do NOT place Suee together on Landmine. Suee will overwrite the landmine, essentially wasting the other facility.**
 
 ## In-depth Guides & Run Notes
 **Disclaimer: In-depth guides and run notes are provided by contributors as-is. Use the documents at your own risk.**
