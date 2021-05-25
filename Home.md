@@ -50,6 +50,7 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
 * [KCCO movement simulator](https://github.com/emerald-devel/gfl-pl-ranking-kcco-move-visualizer)
 * [KR Sim - simulate battles outside of GFL client](https://docs.google.com/document/d/1wvpAAcm5Tt9xLSqgGvDrpEUuR1PKHdZw_Dlvxo0Szl8/edit)
 * [Kordboat formation checklist - possible combinations to change up RNG seed](https://docs.google.com/spreadsheets/d/1GcVtaO5rwl4TeARnuCOeAbyj9uKOBJxoflSf2fQ0OU0/edit?usp=sharing)
+* [Turn 8 end Camping Spots for catching last spawns](https://github.com/emerald-devel/GFL-Resources/blob/8a56eab4682428527ec962bbc3565d136a9d3af3/Turn8_Camping.png)
 
 ***
 
