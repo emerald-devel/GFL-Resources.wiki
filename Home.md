@@ -42,11 +42,14 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
 * [MrFail's notes (3-para)](https://docs.google.com/document/d/1VhM2pmsWPKb_tIsdITeXpDYMfxQbxJryBopyB_6a18s/edit)
 * [Etrikia's notes (3-para)](https://docs.google.com/document/d/1Yj9zahZDaw1n1UQXsvCtzC_o9eiAehjv20FM03ADXCI/edit?usp=sharing)
 * [Anon's guide (4-para)](https://docs.google.com/document/d/1jOrcwQzbBhajGvOe7iXol2lvh9CyDGm1YvaaEvxs2e0/edit)
-* [DMesse's Common mistakes list](https://pastebin.com/iJeGvFni)
+* [neokai's step-by-step (till Turn 6) (4-para)](https://docs.google.com/spreadsheets/d/1ZTpCGja4TibzpV9rUavKk6Xy8O0zKXfMuY27iXYdRkk/edit?usp=sharing)
+
 
 ## Tools for Greater Malding
+* [DMesse's Common mistakes list](https://pastebin.com/iJeGvFni)
 * [KCCO movement simulator](https://github.com/emerald-devel/gfl-pl-ranking-kcco-move-visualizer)
 * [KR Sim - simulate battles outside of GFL client](https://docs.google.com/document/d/1wvpAAcm5Tt9xLSqgGvDrpEUuR1PKHdZw_Dlvxo0Szl8/edit)
+* [Kordboat formation checklist - possible combinations to change up RNG seed](https://docs.google.com/spreadsheets/d/1GcVtaO5rwl4TeARnuCOeAbyj9uKOBJxoflSf2fQ0OU0/edit?usp=sharing)
 
 ***
 
