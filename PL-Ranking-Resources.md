@@ -50,7 +50,7 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
 * [KCCO movement simulator](https://github.com/emerald-devel/gfl-pl-ranking-kcco-move-visualizer)
 * [KR Sim - simulate battles outside of GFL client](https://docs.google.com/document/d/1wvpAAcm5Tt9xLSqgGvDrpEUuR1PKHdZw_Dlvxo0Szl8/edit)
 * [Kordboat formation checklist - possible combinations to change up RNG seed](https://docs.google.com/spreadsheets/d/1GcVtaO5rwl4TeARnuCOeAbyj9uKOBJxoflSf2fQ0OU0/edit?usp=sharing)
-* [Turn 8 end Camping Spots for catching last spawns](https://github.com/emerald-devel/GFL-Resources/blob/8a56eab4682428527ec962bbc3565d136a9d3af3/Turn8_Camping.png)
+* [Turn 8 end Camping Spots for catching last spawns](https://raw.githubusercontent.com/emerald-devel/GFL-Resources/main/PolarizedLight/Turn8_Camping.png)
 
 ***
 
@@ -59,14 +59,14 @@ Welcome to the main page for PL Ranking, where you can find the resources to mal
 Basement refers to the small sub-zone to the bottom left of the main map, and should be a priority for any parachute echelons you have to cap.
 <details> <summary>Basement turn-by-turn guide (0-3 para)</summary>
   <p align="center">
-    <img src="https://github.com/emerald-devel/GFL-Resources/blob/148b8094de957a05a734bbedb3e0976a60a9914e/basement_movelist.png">
+    <img src="https://raw.githubusercontent.com/emerald-devel/GFL-Resources/main/PolarizedLight/basement_movelist.png">
   </p>
 </details>
 
 ELiD Zone refers to the sub-zone to the left of your starting positions, with a M4 NPC heading to the radar at Z1.
 <details> <summary>ELiD turn-by-turn guide</summary>
   <p align="center">
-    <img src="https://github.com/emerald-devel/GFL-Resources/blob/c6f612ca46aec1f70f8cc902720d08b03717237e/ELiD_movelist.png">
+    <img src="https://raw.githubusercontent.com/emerald-devel/GFL-Resources/main/PolarizedLight/ELiD_movelist.png">
   </p>
 </details>
  
@@ -76,8 +76,8 @@ A big chunk of score is locked behind killing the 15 deathstacks crowding the no
 * Deathstacks fall into 8 varieties, ranging from annoying to almost unforgiving.
 <details> <summary>Breakdown of Deathstacks</summary>
   <p align="center">
-    <img src="https://github.com/emerald-devel/GFL-Resources/blob/3d6de0a9e7419b3da07f043f657e4021c9231c80/deathstack_type_breakdown.png">
-    <img src="https://github.com/emerald-devel/GFL-Resources/blob/97c581c4fc8c44b354f37a2fdce0860decf84760/deathstack_kill_breakdown.png">
+    <img src="https://raw.githubusercontent.com/emerald-devel/GFL-Resources/main/PolarizedLight/deathstack_type_breakdown.png">
+    <img src="https://raw.githubusercontent.com/emerald-devel/GFL-Resources/main/PolarizedLight/deathstack_kill_breakdown.png">
   </p>
 </details>
 
@@ -89,11 +89,11 @@ A big chunk of score is locked behind killing the 15 deathstacks crowding the no
 
 <details> <summary>ppbb kiting videos</summary>
   <p>
-    <a href="https://www.youtube.com/playlist?list=PLuXO87UFhkMmeEWNW4NzS-CYwzbwjNM-e"><img src="https://github.com/emerald-devel/GFL-Resources/blob/378c688a41222b2720b0ae5106dca8e6fa3e2c48/ppbb_Excellyon.png">
+    <a href="https://www.youtube.com/playlist?list=PLuXO87UFhkMmeEWNW4NzS-CYwzbwjNM-e"><img src="https://raw.githubusercontent.com/emerald-devel/GFL-Resources/main/PolarizedLight/ppbb_Excellyon.png">
   </p>
  </details>
 <details> <summary>Kordboat kiting videos</summary>
   <p>
-    <a href="https://www.bilibili.com/video/BV1vJ411E75J?p=1"><img src="https://github.com/emerald-devel/GFL-Resources/blob/e1731881cf542e0b09aac7104b3d6954579108e8/Kordboat_Sijun.png">
+    <a href="https://www.bilibili.com/video/BV1vJ411E75J?p=1"><img src="https://raw.githubusercontent.com/emerald-devel/GFL-Resources/main/PolarizedLight/Kordboat_Sijun.png">
   </p>
  </details>
